@@ -1,0 +1,14 @@
+PYTHON ছাড়া EXE বানানোর ধাপ (একবারই করতে হবে)
+=============================================
+
+1. https://github.com এ একটি বিনামূল্যের অ্যাকাউন্ট খুলুন (থাকলে এই ধাপ বাদ দিন)।
+2. New repository ক্লিক করুন। নাম দিন: MyFolderLocker। Public বা Private যেকোনোটি বেছে নিন।
+3. "uploading an existing file" লিংকে ক্লিক করুন।
+4. MyFolderLocker ফোল্ডারের ভেতরের সব ফাইল ও ফোল্ডার (.github সহ) টেনে ছেড়ে দিন।
+   * .github ফোল্ডারটি দেখা না গেলে Windows Explorer-এ "Hidden items" চালু করুন।
+5. Commit changes ক্লিক করুন।
+6. Actions ট্যাবে যান। "Build Windows EXE" চালু হবে। ৫-১০ মিনিট অপেক্ষা করুন, সবুজ টিক দেখালে শেষ।
+7. ওই পেজের নিচে Artifacts-এর অধীনে "MyFolderLocker-exe" ক্লিক করুন। একটি ZIP ডাউনলোড হবে।
+8. ZIP খুলে MyFolderLocker.exe-কে Desktop-এ নিয়ে যান এবং ডাবল-ক্লিক করুন।
+
+এরপর আর GitHub বা Python লাগবে না। EXE ফাইলটিই সফটওয়্যার।
